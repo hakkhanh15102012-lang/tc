@@ -2791,9 +2791,7 @@ function viewStudentDetail(username) {
         `• Chặng 4 (Giá trị việc học & THPT): ${d.profile?.part4 || 'Chưa cập nhật'}`,
         `• Kế hoạch phát triển cá nhân: ${d.profile?.part5 || 'Chưa cập nhật'}`,
         `• Số bài nhật ký AI: ${d.journal?.entries?.length || 0} bài`
-    ].join('
-
-');
+    ].join('\n\n');
     document.getElementById('admin-detail-body').textContent = parts;
     document.getElementById('admin-student-detail').classList.remove('hidden');
 }
